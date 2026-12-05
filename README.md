@@ -1,4 +1,7 @@
 # 🎭 Neghab
+
+[![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+![Tests: 10 passing](https://img.shields.io/badge/tests-10%20passing-brightgreen)
 ### Anonymous links. Real conversations. Private identities.
 
 Create a personal Telegram link, receive anonymous messages, and reply without showing either person's Telegram account to the other. Neghab has a Persian/English interface and an admin panel inside Telegram.
